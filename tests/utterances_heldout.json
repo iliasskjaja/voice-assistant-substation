@@ -1,0 +1,142 @@
+[
+ {
+  "text": "dis moi la charge sur le depart numero 2",
+  "intent": "feeder_load",
+  "feeder": 2
+ },
+ {
+  "text": "c'est quoi le courant du depart 4",
+  "intent": "feeder_load",
+  "feeder": 4
+ },
+ {
+  "text": "what's the current in feeder number three",
+  "intent": "feeder_load",
+  "feeder": 3
+ },
+ {
+  "text": "le depart 1 il est en service",
+  "intent": "feeder_status",
+  "feeder": 1
+ },
+ {
+  "text": "is the breaker on feeder 2 open",
+  "intent": "feeder_status",
+  "feeder": 2
+ },
+ {
+  "text": "dis moi si le depart 5 est ferme",
+  "intent": "feeder_status",
+  "feeder": 5
+ },
+ {
+  "text": "fais moi le point sur le poste",
+  "intent": "substation_summary",
+  "feeder": null
+ },
+ {
+  "text": "tout va bien dans le poste",
+  "intent": "substation_summary",
+  "feeder": null
+ },
+ {
+  "text": "est ce qu'on a des alarmes en cours",
+  "intent": "active_faults",
+  "feeder": null
+ },
+ {
+  "text": "did anything trip",
+  "intent": "active_faults",
+  "feeder": null
+ },
+ {
+  "text": "il y a un defaut quelque part",
+  "intent": "active_faults",
+  "feeder": null
+ },
+ {
+  "text": "la tension sur les barres",
+  "intent": "voltage",
+  "feeder": null
+ },
+ {
+  "text": "what voltage are we at",
+  "intent": "voltage",
+  "feeder": null
+ },
+ {
+  "text": "on est a combien de hertz",
+  "intent": "frequency",
+  "feeder": null
+ },
+ {
+  "text": "le transformateur chauffe t il",
+  "intent": "transformer",
+  "feeder": null
+ },
+ {
+  "text": "how hot is the transformer",
+  "intent": "transformer",
+  "feeder": null
+ },
+ {
+  "text": "quel est le seuil du 51 sur le depart 3",
+  "intent": "protection_settings",
+  "feeder": 3
+ },
+ {
+  "text": "donne moi les settings du depart 2",
+  "intent": "protection_settings",
+  "feeder": 2
+ },
+ {
+  "text": "ok acquitte tout",
+  "intent": "ack_alarms",
+  "feeder": null
+ },
+ {
+  "text": "please acknowledge",
+  "intent": "ack_alarms",
+  "feeder": null
+ },
+ {
+  "text": "coupe le depart 3",
+  "intent": "open_breaker",
+  "feeder": 3
+ },
+ {
+  "text": "ouvre moi le depart 2",
+  "intent": "open_breaker",
+  "feeder": 2
+ },
+ {
+  "text": "remets le depart 4 en service",
+  "intent": "close_breaker",
+  "feeder": 4
+ },
+ {
+  "text": "ferme moi le depart 1",
+  "intent": "close_breaker",
+  "feeder": 1
+ },
+ {
+  "text": "oui confirme",
+  "intent": "confirm",
+  "feeder": null
+ },
+ {
+  "text": "non annule ca",
+  "intent": "cancel",
+  "feeder": null
+ },
+ {
+  "text": "tu sais faire quoi",
+  "intent": "help",
+  "feeder": null
+ },
+ {
+  "text": "alarme depart trois",
+  "intent": "active_faults",
+  "feeder": 3
+ }
+]

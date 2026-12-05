@@ -1,0 +1,407 @@
+[
+ {
+  "text": "quelle est la charge du départ 3",
+  "intent": "feeder_load",
+  "feeder": 3
+ },
+ {
+  "text": "charge du depart 1",
+  "intent": "feeder_load",
+  "feeder": 1
+ },
+ {
+  "text": "combien de courant sur le départ 2",
+  "intent": "feeder_load",
+  "feeder": 2
+ },
+ {
+  "text": "donne moi le courant du départ quatre",
+  "intent": "feeder_load",
+  "feeder": 4
+ },
+ {
+  "text": "what is the load of feeder 5",
+  "intent": "feeder_load",
+  "feeder": 5
+ },
+ {
+  "text": "current on feeder two",
+  "intent": "feeder_load",
+  "feeder": 2
+ },
+ {
+  "text": "puissance du départ 3",
+  "intent": "feeder_load",
+  "feeder": 3
+ },
+ {
+  "text": "combien consomme le départ 4",
+  "intent": "feeder_load",
+  "feeder": 4
+ },
+ {
+  "text": "how much power on feeder 1",
+  "intent": "feeder_load",
+  "feeder": 1
+ },
+ {
+  "text": "quel est l'ampérage du départ 5",
+  "intent": "feeder_load",
+  "feeder": 5
+ },
+ {
+  "text": "charge départ cinq",
+  "intent": "feeder_load",
+  "feeder": 5
+ },
+ {
+  "text": "load of feeder three",
+  "intent": "feeder_load",
+  "feeder": 3
+ },
+ {
+  "text": "état du départ 3",
+  "intent": "feeder_status",
+  "feeder": 3
+ },
+ {
+  "text": "le départ 2 est-il fermé",
+  "intent": "feeder_status",
+  "feeder": 2
+ },
+ {
+  "text": "est ce que le depart 4 est ouvert",
+  "intent": "feeder_status",
+  "feeder": 4
+ },
+ {
+  "text": "status of feeder 1",
+  "intent": "feeder_status",
+  "feeder": 1
+ },
+ {
+  "text": "is feeder 5 closed",
+  "intent": "feeder_status",
+  "feeder": 5
+ },
+ {
+  "text": "etat du disjoncteur du depart 2",
+  "intent": "feeder_status",
+  "feeder": 2
+ },
+ {
+  "text": "donne moi l'état du départ trois",
+  "intent": "feeder_status",
+  "feeder": 3
+ },
+ {
+  "text": "feeder four state",
+  "intent": "feeder_status",
+  "feeder": 4
+ },
+ {
+  "text": "état du poste",
+  "intent": "substation_summary",
+  "feeder": null
+ },
+ {
+  "text": "donne moi un résumé",
+  "intent": "substation_summary",
+  "feeder": null
+ },
+ {
+  "text": "situation générale du poste",
+  "intent": "substation_summary",
+  "feeder": null
+ },
+ {
+  "text": "substation summary",
+  "intent": "substation_summary",
+  "feeder": null
+ },
+ {
+  "text": "give me an overview of the substation",
+  "intent": "substation_summary",
+  "feeder": null
+ },
+ {
+  "text": "etat general",
+  "intent": "substation_summary",
+  "feeder": null
+ },
+ {
+  "text": "resume du poste",
+  "intent": "substation_summary",
+  "feeder": null
+ },
+ {
+  "text": "y a-t-il un défaut actif",
+  "intent": "active_faults",
+  "feeder": null
+ },
+ {
+  "text": "quelles sont les alarmes",
+  "intent": "active_faults",
+  "feeder": null
+ },
+ {
+  "text": "any active fault",
+  "intent": "active_faults",
+  "feeder": null
+ },
+ {
+  "text": "is there an alarm",
+  "intent": "active_faults",
+  "feeder": null
+ },
+ {
+  "text": "y a t il un declenchement",
+  "intent": "active_faults",
+  "feeder": null
+ },
+ {
+  "text": "show me the active alarms",
+  "intent": "active_faults",
+  "feeder": null
+ },
+ {
+  "text": "est ce qu'il y a un problème de protection",
+  "intent": "active_faults",
+  "feeder": null
+ },
+ {
+  "text": "what faults are there",
+  "intent": "active_faults",
+  "feeder": null
+ },
+ {
+  "text": "quelles alarmes sont actives",
+  "intent": "active_faults",
+  "feeder": null
+ },
+ {
+  "text": "quelle est la tension du jeu de barres",
+  "intent": "voltage",
+  "feeder": null
+ },
+ {
+  "text": "busbar voltage",
+  "intent": "voltage",
+  "feeder": null
+ },
+ {
+  "text": "tension",
+  "intent": "voltage",
+  "feeder": null
+ },
+ {
+  "text": "what is the voltage",
+  "intent": "voltage",
+  "feeder": null
+ },
+ {
+  "text": "combien de kv sur le jeu de barres",
+  "intent": "voltage",
+  "feeder": null
+ },
+ {
+  "text": "quelle est la fréquence",
+  "intent": "frequency",
+  "feeder": null
+ },
+ {
+  "text": "frequency please",
+  "intent": "frequency",
+  "feeder": null
+ },
+ {
+  "text": "combien de hertz",
+  "intent": "frequency",
+  "feeder": null
+ },
+ {
+  "text": "what is the frequency",
+  "intent": "frequency",
+  "feeder": null
+ },
+ {
+  "text": "température du transformateur",
+  "intent": "transformer",
+  "feeder": null
+ },
+ {
+  "text": "charge du transfo",
+  "intent": "transformer",
+  "feeder": null
+ },
+ {
+  "text": "transformer oil temperature",
+  "intent": "transformer",
+  "feeder": null
+ },
+ {
+  "text": "etat du transformateur",
+  "intent": "transformer",
+  "feeder": null
+ },
+ {
+  "text": "temperature huile",
+  "intent": "transformer",
+  "feeder": null
+ },
+ {
+  "text": "réglages de la protection du départ 2",
+  "intent": "protection_settings",
+  "feeder": 2
+ },
+ {
+  "text": "seuil de protection départ 3",
+  "intent": "protection_settings",
+  "feeder": 3
+ },
+ {
+  "text": "settings of feeder 4",
+  "intent": "protection_settings",
+  "feeder": 4
+ },
+ {
+  "text": "quels sont les reglages du depart 1",
+  "intent": "protection_settings",
+  "feeder": 1
+ },
+ {
+  "text": "protection threshold feeder five",
+  "intent": "protection_settings",
+  "feeder": 5
+ },
+ {
+  "text": "acquitter les alarmes",
+  "intent": "ack_alarms",
+  "feeder": null
+ },
+ {
+  "text": "acquitte",
+  "intent": "ack_alarms",
+  "feeder": null
+ },
+ {
+  "text": "acknowledge alarms",
+  "intent": "ack_alarms",
+  "feeder": null
+ },
+ {
+  "text": "quittance des alarmes",
+  "intent": "ack_alarms",
+  "feeder": null
+ },
+ {
+  "text": "ouvre le départ 3",
+  "intent": "open_breaker",
+  "feeder": 3
+ },
+ {
+  "text": "ouvrir le départ 1",
+  "intent": "open_breaker",
+  "feeder": 1
+ },
+ {
+  "text": "open feeder 2",
+  "intent": "open_breaker",
+  "feeder": 2
+ },
+ {
+  "text": "please open feeder four",
+  "intent": "open_breaker",
+  "feeder": 4
+ },
+ {
+  "text": "peux tu ouvrir le depart 5",
+  "intent": "open_breaker",
+  "feeder": 5
+ },
+ {
+  "text": "ferme le départ 3",
+  "intent": "close_breaker",
+  "feeder": 3
+ },
+ {
+  "text": "fermer le départ 2",
+  "intent": "close_breaker",
+  "feeder": 2
+ },
+ {
+  "text": "close feeder 1",
+  "intent": "close_breaker",
+  "feeder": 1
+ },
+ {
+  "text": "please close feeder 5",
+  "intent": "close_breaker",
+  "feeder": 5
+ },
+ {
+  "text": "enclenche le depart 4",
+  "intent": "close_breaker",
+  "feeder": 4
+ },
+ {
+  "text": "confirme",
+  "intent": "confirm",
+  "feeder": null
+ },
+ {
+  "text": "oui",
+  "intent": "confirm",
+  "feeder": null
+ },
+ {
+  "text": "confirm",
+  "intent": "confirm",
+  "feeder": null
+ },
+ {
+  "text": "yes",
+  "intent": "confirm",
+  "feeder": null
+ },
+ {
+  "text": "annule",
+  "intent": "cancel",
+  "feeder": null
+ },
+ {
+  "text": "annuler",
+  "intent": "cancel",
+  "feeder": null
+ },
+ {
+  "text": "cancel",
+  "intent": "cancel",
+  "feeder": null
+ },
+ {
+  "text": "non",
+  "intent": "cancel",
+  "feeder": null
+ },
+ {
+  "text": "aide",
+  "intent": "help",
+  "feeder": null
+ },
+ {
+  "text": "help",
+  "intent": "help",
+  "feeder": null
+ },
+ {
+  "text": "quelles sont les commandes",
+  "intent": "help",
+  "feeder": null
+ },
+ {
+  "text": "what can you do",
+  "intent": "help",
+  "feeder": null
+ }
+]

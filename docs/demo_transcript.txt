@@ -1,0 +1,65 @@
+=== arret_general
+[   7.0s] operateur: État du poste
+[   7.0s] assistant: Arrêt général. Le poste est hors tension, arrivée ouverte. 2 alarmes actives : protection 87B sur JdB, différentielle jeu de barres, arrêt général (AG); protection 86 sur JdB, relais de verrouillage actif, réenclenchement bloqué.
+[   7.0s] operateur: Y a-t-il un défaut actif ?
+[   7.0s] assistant: Oui, 2 défauts actifs. protection 87B sur JdB, différentielle jeu de barres, arrêt général (AG); protection 86 sur JdB, relais de verrouillage actif, réenclenchement bloqué.
+[   7.0s] operateur: Tension du jeu de barres
+[   7.0s] assistant: Le jeu de barres est hors tension.
+[   7.0s] operateur: Ferme le départ 1
+[   7.0s] assistant: Je dois fermer le départ 1. Dites confirme pour exécuter, ou annule.
+[   7.0s] operateur: Confirme
+[   7.0s] assistant: Impossible de fermer le départ 1 : l'arrivée est ouverte ou le verrouillage est actif.
+[   7.0s] operateur: Acquitter les alarmes
+[   7.0s] assistant: 2 alarmes acquittées.
+[   9.0s] operateur: Ferme le départ 1
+[   9.0s] assistant: Je dois fermer le départ 1. Dites confirme pour exécuter, ou annule.
+[   9.0s] operateur: Confirme
+[   9.0s] assistant: Départ 1 fermé.
+[  11.0s] operateur: Charge du départ 1
+[  11.0s] assistant: Le départ 1, Zone industrielle, débite 135 ampères, soit 54 % de son courant assigné, pour 4,6 mégawatts.
+
+=== defaut_phase_d2
+[   8.0s] operateur: Y a-t-il un défaut actif ?
+[   8.0s] assistant: Oui, 1 défaut actif. protection 51 sur D2, maximum de courant temporisé, 985 A.
+[   8.0s] operateur: État du départ 2
+[   8.0s] assistant: Le départ 2, Ville nord, est ouvert après déclenchement protection 51.
+[   8.0s] operateur: Acquitter les alarmes
+[   8.0s] assistant: 1 alarme acquittée.
+[   8.0s] operateur: Ferme le départ 2
+[   8.0s] assistant: Je dois fermer le départ 2. Dites confirme pour exécuter, ou annule.
+[   8.0s] operateur: Confirme
+[   8.0s] assistant: Départ 2 fermé.
+[  11.0s] operateur: Charge du départ 2
+[  11.0s] assistant: Le départ 2, Ville nord, débite 102 ampères, soit 51 % de son courant assigné, pour 3,7 mégawatts.
+
+=== defaut_terre_d4
+[   8.0s] operateur: Y a-t-il un défaut actif ?
+[   8.0s] assistant: Oui, 1 défaut actif. protection 51N sur D4, défaut terre, 299 A.
+[   8.0s] operateur: What is the status of feeder four?
+[   8.0s] assistant: Feeder 4, Rural Ouled Teima, is open after a protection trip, 51N.
+
+=== service_normal
+[   5.0s] operateur: Donne-moi l'état du poste
+[   5.0s] assistant: Poste en service. Tension jeu de barres 21,4 kV, fréquence 50,01 hertz. Transformateur à 18,1 MVA, huile à 48 degrés. 5 départs sur 5 fermés. Aucune alarme active.
+[   5.0s] operateur: Quelle est la charge du départ 3 ?
+[   5.0s] assistant: Le départ 3, Ville sud, débite 98 ampères, soit 61 % de son courant assigné, pour 3,5 mégawatts.
+[   5.0s] operateur: Y a-t-il un défaut actif ?
+[   5.0s] assistant: Non, aucun défaut actif.
+[   5.0s] operateur: What is the voltage on the busbar?
+[   5.0s] assistant: Busbar voltage is 21.4 kilovolts, 97.2 percent of nominal.
+[   5.0s] operateur: Réglages de la protection du départ 2
+[   5.0s] assistant: Départ 2. Protection 51 : seuil 240 ampères, courbe standard inverse, TMS 0,2. Protection 50 : 1600 ampères. Protection 51N : 60 ampères, temporisation 0,5 seconde.
+
+=== surcharge_d3
+[   5.0s] operateur: Quelle est la charge du départ 3 ?
+[   5.0s] assistant: Le départ 3, Ville sud, débite 98 ampères, soit 61 % de son courant assigné, pour 3,5 mégawatts.
+[   9.0s] operateur: Y a-t-il un défaut actif ?
+[   9.0s] assistant: Oui, 1 défaut actif. protection 49 sur D3, surcharge, 216 A pour In = 160 A.
+[   9.0s] operateur: Courant du départ 3
+[   9.0s] assistant: Le départ 3, Ville sud, débite 216 ampères, soit 135 % de son courant assigné, pour 7,8 mégawatts.
+[  34.0s] operateur: État du départ 3
+[  34.0s] assistant: Le départ 3, Ville sud, est ouvert après déclenchement protection 51.
+[  34.0s] operateur: Acquitter les alarmes
+[  34.0s] assistant: 2 alarmes acquittées.
+[  34.0s] operateur: Y a-t-il un défaut actif ?
+[  34.0s] assistant: Non, aucun défaut actif.

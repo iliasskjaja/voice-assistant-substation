@@ -1,0 +1,17 @@
+[project]
+name = "poste-vocal"
+version = "0.1.0"
+description = "Assistant vocal pour poste électrique 60/22 kV : mesures, départs, alarmes, protections ANSI"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Iliass Kjaja"}]
+
+[project.scripts]
+poste-vocal = "poste_vocal.cli:main"
+
+[tool.setuptools]
+packages = ["poste_vocal"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

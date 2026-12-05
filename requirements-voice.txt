@@ -1,0 +1,6 @@
+# voix (optionnel)
+SpeechRecognition
+pyaudio
+vosk
+pyttsx3
+gTTS

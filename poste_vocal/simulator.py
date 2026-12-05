@@ -178,13 +178,13 @@ class Substation:
 
     def _protections(self, dt: float):
         flt = self.fault
-        # défaut JdB : différentielle 87B, instantanée -> AG
+        # défaut JdB : différentielle 87B, instantanée -> blackout
         if flt and flt.kind == "jdb" and self.incomer_closed:
             self.incomer_closed = False
             for f in self.feeders.values():
                 f.closed = False
                 f.locked_out = True
-            self._raise("87B", "JdB", "différentielle jeu de barres, arrêt général (AG)", "trip")
+            self._raise("87B", "JdB", "différentielle jeu de barres, blackout poste", "trip")
             self._raise("86", "JdB", "relais de verrouillage actif, réenclenchement bloqué", "trip")
             self.fault = None
             return
@@ -289,7 +289,7 @@ class Substation:
         return True
 
     def reset(self):
-        """Réarmement après AG : ferme l'arrivée, lève les verrouillages."""
+        """Réarmement après blackout : ferme l'arrivée, lève les verrouillages."""
         self.incomer_closed = True
         for f in self.feeders.values():
             f.locked_out = False

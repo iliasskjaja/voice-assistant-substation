@@ -102,11 +102,11 @@ def test_active_fault_reported_after_trip():
     assert ans.startswith("Oui") and "51N" in ans and "D4" in ans
 
 
-def test_general_shutdown_summary():
+def test_blackout_summary():
     s = Substation(); s.run(1)
     a = Assistant(s)
     s.inject_fault(Fault(None, "jdb")); s.run(1)
-    assert "Arrêt général" in a.handle("état du poste")
+    assert "Blackout" in a.handle("état du poste")
     assert "hors tension" in a.handle("tension du jeu de barres")
 
 
@@ -117,7 +117,7 @@ def test_every_scenario_runs(name):
     assert len(r.tr.t) > 10
 
 
-def test_scenario_arret_general_final_state():
-    r = run("arret_general")
+def test_scenario_blackout_jdb_final_state():
+    r = run("blackout_jdb")
     assert r.sub.feeders[1].closed and r.sub.incomer_closed
     assert any("impossible" in t.lower() for _, w, t in r.tr.transcript if w == "assistant")

@@ -77,7 +77,7 @@ def test_overload_raises_alarm_then_trips():
     assert not s.feeders[3].closed
 
 
-def test_busbar_fault_causes_general_shutdown_and_lockout():
+def test_busbar_fault_causes_blackout_and_lockout():
     s = Substation()
     s.inject_fault(Fault(None, "jdb"))
     s.run(0.5)

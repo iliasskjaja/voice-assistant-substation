@@ -1,8 +1,8 @@
-=== arret_general
+=== blackout_jdb
 [   7.0s] operateur: État du poste
-[   7.0s] assistant: Arrêt général. Le poste est hors tension, arrivée ouverte. 2 alarmes actives : protection 87B sur JdB, différentielle jeu de barres, arrêt général (AG); protection 86 sur JdB, relais de verrouillage actif, réenclenchement bloqué.
+[   7.0s] assistant: Blackout. Le poste est hors tension, arrivée ouverte. 2 alarmes actives : protection 87B sur JdB, différentielle jeu de barres, blackout poste; protection 86 sur JdB, relais de verrouillage actif, réenclenchement bloqué.
 [   7.0s] operateur: Y a-t-il un défaut actif ?
-[   7.0s] assistant: Oui, 2 défauts actifs. protection 87B sur JdB, différentielle jeu de barres, arrêt général (AG); protection 86 sur JdB, relais de verrouillage actif, réenclenchement bloqué.
+[   7.0s] assistant: Oui, 2 défauts actifs. protection 87B sur JdB, différentielle jeu de barres, blackout poste; protection 86 sur JdB, relais de verrouillage actif, réenclenchement bloqué.
 [   7.0s] operateur: Tension du jeu de barres
 [   7.0s] assistant: Le jeu de barres est hors tension.
 [   7.0s] operateur: Ferme le départ 1

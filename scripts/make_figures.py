@@ -85,12 +85,12 @@ def fig_overload():
 
 
 def fig_ag():
-    r = run("arret_general")
+    r = run("blackout_jdb")
     tr = r.tr
     t = np.array(tr.t)
     fig, ax = plt.subplots(2, 1, figsize=(8, 5), sharex=True)
     ax[0].plot(t, tr.v_bus, color="tab:purple")
-    ax[0].set(ylabel="tension JdB (kV)", title="Défaut jeu de barres, AG puis réarmement")
+    ax[0].set(ylabel="tension JdB (kV)", title="Défaut jeu de barres, blackout puis réarmement")
     for n in range(1, 6):
         ax[1].plot(t, tr.i[n], label=f"D{n}")
     ax[1].set(xlabel="temps (s)", ylabel="courant (A)")
@@ -100,7 +100,7 @@ def fig_ag():
             a.axvline(tt, color="k", lw=0.7)
         ax[0].annotate(txt, (tt, 1), rotation=90, ha="right", va="bottom")
     fig.tight_layout()
-    fig.savefig(FIG / "arret_general.png", dpi=140)
+    fig.savefig(FIG / "blackout_jdb.png", dpi=140)
     plt.close(fig)
 
 

@@ -91,7 +91,7 @@ def defaut_terre_d4(r: Runner):
     r.ask("What is the status of feeder four?")
 
 
-def arret_general(r: Runner):
+def blackout_jdb(r: Runner):
     r.advance(5)
     r.sub.inject_fault(Fault(None, "jdb"))
     r.mark("défaut jeu de barres")
@@ -116,7 +116,7 @@ SCENARIOS: Dict[str, Callable[[Runner], None]] = {
     "surcharge_d3": surcharge_d3,
     "defaut_phase_d2": defaut_phase_d2,
     "defaut_terre_d4": defaut_terre_d4,
-    "arret_general": arret_general,
+    "blackout_jdb": blackout_jdb,
 }
 
 

@@ -15,7 +15,7 @@ numériques (S5). Le projet est écrit en Python, le noyau n'a aucune dépendanc
 ## Ce que fait le projet
 
 - **Simulateur de poste 60/22 kV** : un transformateur 25 MVA, un jeu de barres 22 kV, 5 départs MT avec profil de charge journalier, tension, fréquence, image thermique du transformateur.
-- **Protections ANSI** : 50/51 (maximum de courant, courbe CEI standard inverse), 50N/51N (terre, temps défini), 27/59 (tension), 81 (fréquence), 49 (surcharge et température d'huile), 87B (différentielle jeu de barres) et 86 (verrouillage après AG).
+- **Protections ANSI** : 50/51 (maximum de courant, courbe CEI standard inverse), 50N/51N (terre, temps défini), 27/59 (tension), 81 (fréquence), 49 (surcharge et température d'huile), 87B (différentielle jeu de barres) et 86 (verrouillage après blackout).
 - **Régime de neutre** : neutre MT à la terre par résistance (42,3 Ω), le courant de défaut terre est limité à environ 300 A.
 - **Compréhension des phrases** : détection d'intention par mots-clés pondérés, numéro de départ en chiffres ou en lettres ("départ quatre", "feeder two"), tolérance aux fautes de reconnaissance vocale.
 - **Réponses** dans la langue de la question, avec lecture des vraies valeurs du simulateur.
@@ -40,7 +40,7 @@ python -m poste_vocal ecoute --stt sr --tts pyttsx3
 python -m poste_vocal ecoute --stt vosk --vosk-model chemin/vers/vosk-model-small-fr --tts pyttsx3
 ```
 
-Scénarios : `service_normal`, `surcharge_d3`, `defaut_phase_d2`, `defaut_terre_d4`, `arret_general`.
+Scénarios : `service_normal`, `surcharge_d3`, `defaut_phase_d2`, `defaut_terre_d4`, `blackout_jdb`.
 
 ## Structure
 
@@ -75,12 +75,12 @@ Charge multipliée par 2,2 : alarme 49 à 5,1 s (courant au-dessus de In = 160 A
 
 ![surcharge D3](docs/figures/surcharge_d3.png)
 
-### Défaut jeu de barres : arrêt général
+### Défaut jeu de barres : blackout du poste
 
 La différentielle 87B ouvre l'arrivée et les 5 départs, le relais 86 bloque le réenclenchement. L'assistant refuse de fermer le départ 1
 tant que le poste n'est pas réarmé, puis l'accepte après réarmement et confirmation.
 
-![AG](docs/figures/arret_general.png)
+![blackout](docs/figures/blackout_jdb.png)
 
 ### Dashboard
 
@@ -111,7 +111,7 @@ sans retoucher le code pour les faire passer (25/28). Les 3 phrases ratées : "c
 python -m pytest -q      # 113 passed
 ```
 
-Ils couvrent la courbe CEI (valeur de la norme à I/Is = 10), les temps de déclenchement 50, 51 et 51N, la surcharge, l'AG et le verrouillage,
+Ils couvrent la courbe CEI (valeur de la norme à I/Is = 10), les temps de déclenchement 50, 51 et 51N, la surcharge, le blackout sur défaut jeu de barres et le verrouillage,
 la reproductibilité de la simulation, les phrases étiquetées, la confirmation et l'expiration des manoeuvres, l'API du dashboard et la boucle
 vocale avec des faux STT/TTS. Le workflow GitHub Actions (`.github/workflows/tests.yml`) les lance sur Python 3.10, 3.11 et 3.12.
 

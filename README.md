@@ -1,7 +1,7 @@
 # poste-vocal : assistant vocal pour poste électrique 60/22 kV
 
 ![tests](https://github.com/iliasskjaja/voice-assistant-substation/actions/workflows/tests.yml/badge.svg)
-![python](https://img.shields.io/badge/python-3.9%2B-blue)
+![python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![license](https://img.shields.io/badge/license-MIT-green)
 
 Un opérateur de poste a les mains prises et les yeux sur un synoptique. Ici il pose la question à voix haute
@@ -113,7 +113,7 @@ python -m pytest -q      # 113 passed
 
 Ils couvrent la courbe CEI (valeur de la norme à I/Is = 10), les temps de déclenchement 50, 51 et 51N, la surcharge, l'AG et le verrouillage,
 la reproductibilité de la simulation, les phrases étiquetées, la confirmation et l'expiration des manoeuvres, l'API du dashboard et la boucle
-vocale avec des faux STT/TTS. Le workflow GitHub Actions (`.github/workflows/tests.yml`) les lance sur Python 3.9, 3.11 et 3.12.
+vocale avec des faux STT/TTS. Le workflow GitHub Actions (`.github/workflows/tests.yml`) les lance sur Python 3.10, 3.11 et 3.12.
 
 ## Hypothèses du modèle
 
